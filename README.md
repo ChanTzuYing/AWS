@@ -17,3 +17,7 @@ Lab 3.7 - Amazon SageMaker - Hyperparameter Tuning
 <img width="1919" height="1075" alt="image" src="https://github.com/user-attachments/assets/ad3d642f-c9ed-42fc-a24e-f25213564bcc" />
 Module 3 Knowledge Check 
 <img width="1919" height="1070" alt="image" src="https://github.com/user-attachments/assets/3df86c0d-5184-47bc-8914-cb3460c69cff" />
+加分題 Challenge lab
+<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/e6d9ed68-dbe2-4a90-8571-55416830463f" />
+Module 4 Knowledge Check
+<img width="1919" height="1068" alt="image" src="https://github.com/user-attachments/assets/55299524-aaaa-472e-b48b-4da71a1158a3" />
