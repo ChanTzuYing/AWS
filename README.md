@@ -21,3 +21,5 @@ Module 3 Knowledge Check
 <img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/e6d9ed68-dbe2-4a90-8571-55416830463f" />
 Module 4 Knowledge Check
 <img width="1919" height="1068" alt="image" src="https://github.com/user-attachments/assets/55299524-aaaa-472e-b48b-4da71a1158a3" />
+Module 5 Knowledge Check
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2d6e0382-036b-4ff0-b14b-52433bce60ae" />
