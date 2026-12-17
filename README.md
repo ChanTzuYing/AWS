@@ -27,3 +27,5 @@ Lab 5 - Guided Lab: Facial Recognition
 <img width="1919" height="1074" alt="image" src="https://github.com/user-attachments/assets/bde96a18-99d6-42d1-a1c3-8b366bd60400" />
 Module 6 Knowledge Check
 <img width="1919" height="1075" alt="image" src="https://github.com/user-attachments/assets/e3834d3b-d8cd-454c-aa60-a1ebaf69ab12" />
+ Module 7 Knowledge Check
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/30ee9c20-44b5-4912-866f-70a98876be7a" />
